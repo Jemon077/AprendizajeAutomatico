@@ -1,2 +1,2 @@
 # AprendizajeAutomatico
-## Actividad desarrollada por el Grupo 8
+## Actividad ACA 1 desarrollada por el Grupo 8
